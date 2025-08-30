@@ -24,3 +24,7 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 << <img width="1920" height="1080" alt="Captura de tela 2025-08-30 121206" src="https://github.com/user-attachments/assets/dad8d826-fe49-4768-ac5a-e2b20cfece7d" />
   >>
+<<img width="1905" height="658" alt="Captura de tela 2025-08-30 141529" src="https://github.com/user-attachments/assets/bbc8770c-340a-4cc9-92ac-3b69be150914" />
+   >>
+> <img width="1919" height="851" alt="Captura de tela 2025-08-30 141516" src="https://github.com/user-attachments/assets/b6551156-c126-43fc-9eda-881039fe0ee0" />
+ >
